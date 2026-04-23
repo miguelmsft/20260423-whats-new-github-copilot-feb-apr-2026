@@ -1,0 +1,14 @@
+<article class="slide" data-number="14" data-type="boxes" data-section="Copilot CLI">
+  <div class="slide-bg"></div>
+  <div class="slide-content">
+    <h1 class="slide-title">Rubber Duck: cross-family second opinion</h1>
+    <div class="callout-wrap"><span class="date-callout">Apr 6, 2026 · Experimental</span></div>
+    <div class="tool-grid">
+    <div class="tool-card"><div class="tool-card-icon">🦆</div><div class="tool-card-title">What it is</div><div class="tool-card-body">A second model from a <strong>different AI family</strong> acts as an independent reviewer, assessing the agent's plans and work at critical moments.</div></div>
+    <div class="tool-card"><div class="tool-card-icon">🎯</div><div class="tool-card-title">When it triggers</div><div class="tool-card-body">After drafting a plan · after complex implementation · after writing tests (before executing) · reactively when the agent gets stuck.</div></div>
+    <div class="tool-card"><div class="tool-card-icon">📈</div><div class="tool-card-title">Results</div><div class="tool-card-body">Sonnet 4.6 + Rubber Duck (GPT-5.4) closed <strong>74.7%</strong> of the performance gap between Sonnet and Opus — near-Opus quality at Sonnet cost.</div></div>
+    <div class="tool-card"><div class="tool-card-icon">⚙️</div><div class="tool-card-title">Architecture</div><div class="tool-card-body">Invoked through the existing <code>task</code> tool — same infrastructure as other sub-agents. Enable via <code>/experimental</code>. Requires Claude orchestrator + GPT-5.4 access.</div></div>
+  </div>
+  </div>
+  <aside class="speaker-notes" hidden>Rubber Duck is an experimental feature shipped Apr 6. The key insight: cross-family review catches blind spots that same-family review misses. It uses the existing task/sub-agent infrastructure, so it's not a separate system — it's a new sub-agent type. The 74.7% gap-closing stat is from the official blog post. Activation: /experimental in CLI; available when orchestrator is Claude (Opus/Sonnet/Haiku) with GPT-5.4 access enabled. Source: https://github.blog/ai-and-ml/github-copilot/github-copilot-cli-combines-model-families-for-a-second-opinion/</aside>
+</article>

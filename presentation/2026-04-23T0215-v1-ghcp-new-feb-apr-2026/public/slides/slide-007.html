@@ -1,0 +1,13 @@
+<article class="slide" data-number="7" data-type="boxes" data-section="Copilot CLI">
+  <div class="slide-bg"></div>
+  <div class="slide-content">
+    <h1 class="slide-title">Deep dive: <code>/diff</code> and <code>/review</code></h1>
+    <div class="tool-grid">
+    <div class="tool-card"><div class="tool-card-icon">📊</div><div class="tool-card-title"><code>/diff</code></div><div class="tool-card-body">Shows syntax-highlighted inline diffs of all changes made in the current session. Includes line-specific comments so you can inspect exactly what the agent changed before committing.</div></div>
+    <div class="tool-card"><div class="tool-card-icon">🔍</div><div class="tool-card-title"><code>/review</code></div><div class="tool-card-body">Runs an agentic code review of your staged or unstaged changes before commit. The agent examines diffs, flags issues, and suggests improvements — a built-in pre-commit quality gate.</div></div>
+    <div class="tool-card"><div class="tool-card-icon">⏪</div><div class="tool-card-title">Rewind (<code>Esc–Esc</code>)</div><div class="tool-card-body">Rewinds file changes to any previous session snapshot. Paired with <code>/diff</code> and <code>/review</code>, this gives you a full undo safety net for agentic work.</div></div>
+    <div class="tool-card"><div class="tool-card-icon">✅</div><div class="tool-card-title">Workflow</div><div class="tool-card-body">Autopilot → <code>/diff</code> to inspect → <code>/review</code> to validate → commit with confidence — or <code>Esc–Esc</code> to roll back.</div></div>
+  </div>
+  </div>
+  <aside class="speaker-notes" hidden>This is the "trust but verify" workflow for agentic coding. /diff shows you exactly what changed (syntax-highlighted, with line-specific comments). /review goes further — it's an agentic review that examines the diff and flags potential issues. Combined with Esc–Esc rewind to any session snapshot, you have a complete safety net. Demo suggestion: make a multi-file change in autopilot, then /diff → /review → commit or Esc–Esc to revert.</aside>
+</article>

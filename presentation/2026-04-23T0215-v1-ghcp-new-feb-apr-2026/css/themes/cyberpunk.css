@@ -1,0 +1,19 @@
+[data-theme="cyberpunk"] {
+  --bg-primary: #0a0a0f; --bg-secondary: #12121a;
+  --bg-card: rgba(255,255,255,0.03); --border-card: rgba(0,255,213,0.25);
+  --text-primary: #e0e0e8; --text-secondary: rgba(224,224,232,0.65);
+  --accent-primary: #00ffd5; --accent-secondary: #ff2d95;
+  --gradient-title: linear-gradient(135deg, #00ffd5, #ff2d95);
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --kw: #ff2d95; --str: #00ffd5; --cmt: #555566; --fn: #bf5fff; --num: #ffcc00;
+}
+[data-theme="cyberpunk"] #presentation::before {
+  content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background-image:
+    linear-gradient(rgba(0,255,213,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,255,213,0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+[data-theme="cyberpunk"] .slide-title { text-shadow: 0 0 30px rgba(0,255,213,0.3); }

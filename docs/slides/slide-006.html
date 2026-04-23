@@ -1,0 +1,13 @@
+<article class="slide" data-number="6" data-type="boxes" data-section="Copilot CLI">
+  <div class="slide-bg"></div>
+  <div class="slide-content">
+    <h1 class="slide-title">What you get at GA</h1>
+    <div class="tool-grid">
+    <div class="tool-card"><div class="tool-card-icon">🎛️</div><div class="tool-card-title">Three modes</div><div class="tool-card-body">interactive · <code>/plan</code> (Shift+Tab) · autopilot</div></div>
+    <div class="tool-card"><div class="tool-card-icon">🤝</div><div class="tool-card-title">Built-in sub-agents</div><div class="tool-card-body">Explore · Task · Code Review · Plan — runnable in parallel</div></div>
+    <div class="tool-card"><div class="tool-card-icon">↩️</div><div class="tool-card-title">Review &amp; undo</div><div class="tool-card-body"><code>/diff</code>, <code>/review</code>, <code>Esc–Esc</code> rewind to any session snapshot</div></div>
+    <div class="tool-card"><div class="tool-card-icon">♾️</div><div class="tool-card-title">Infinite sessions</div><div class="tool-card-body">auto-compaction at ~95% context; repo memory across sessions</div></div>
+  </div>
+  </div>
+  <aside class="speaker-notes" hidden>Catalog slide, trimmed to what matters. Extensibility (MCP, <code>/plugin install owner/repo</code>, .agent.md custom agents, pre/postToolUse hooks) and install options (npm / Homebrew / WinGet / install script / Codespaces / Dev Containers on macOS, Linux, Windows) are in these notes — pull up if asked. Two least-obvious capabilities: (1) <code>&amp;</code> prefix delegates a prompt to the cloud agent (preview of section 3); (2) infinite sessions via auto-compaction means you don't restart mid-task. Demo: run <code>copilot</code> in a repo, try /plan → autopilot → /review before commit.</aside>
+</article>

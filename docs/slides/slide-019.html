@@ -1,0 +1,14 @@
+<article class="slide" data-number="19" data-type="list" data-section="Copilot in VS Code">
+  <div class="slide-bg"></div>
+  <div class="slide-content">
+    <h1 class="slide-title">Configuring custom approvals in VS Code</h1>
+    <ul class="slide-list">
+    <li><strong>Slash commands</strong> — <code>/autoApprove</code> (alias <code>/yolo</code>) and <code>/disableAutoApprove</code> toggle global auto-approve from the chat input (v1.110).</li>
+    <li><strong>Permissions picker</strong> — session-scoped dropdown: <em>Default Approvals</em> → <em>Bypass Approvals</em> → <em>Autopilot</em>. First-run warning gate on Bypass/Autopilot (v1.111).</li>
+    <li><strong>Fine-grained approval</strong> — proposed <code>approveCombination</code> API lets tools scope approval to specific arguments, e.g. "Allow reading <em>foo.txt</em>" without approving all file reads (v1.114).</li>
+    <li><strong>Tool confirmation carousel</strong> — compact navigable review of multiple pending tool calls. Setting: <code>chat.tools.confirmationCarousel.enabled</code> (v1.116).</li>
+    <li><strong>Setting</strong> — <code>chat.autopilot.enabled</code> (off in Stable, on in Insiders). Org-managed via group policy.</li>
+  </ul>
+  </div>
+  <aside class="speaker-notes" hidden>This slide walks through how to actually configure what gets approved and what doesn't. The progression is: v1.110 gave slash commands for global auto-approve, v1.111 added the three-level picker, v1.114 proposed fine-grained per-argument approval, and v1.116 added the confirmation carousel for reviewing multiple pending tool calls at once. For enterprise teams: chat.autopilot.enabled is org-managed, so admins control whether Autopilot is available. The approveCombination API is still proposed (not finalized).</aside>
+</article>

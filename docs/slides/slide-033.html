@@ -1,0 +1,40 @@
+<article class="slide" data-number="33" data-type="diagram" data-section="Copilot cloud coding agent">
+  <style>
+    .slide[data-number="33"] .flow-step { padding: 6px 22px; }
+    .slide[data-number="33"] .flow-step-desc { font-size: 25px; margin-top: 2px; line-height: 1.35; }
+    .slide[data-number="33"] .flow-connector { height: 22px; }
+    .slide[data-number="33"] .flow-container { gap: 10px; }
+  </style>
+  <div class="slide-bg"></div>
+  <div class="slide-content">
+    <h1 class="slide-title">Execution flow</h1>
+    <div class="flow-container">
+    <div class="flow-step">
+      <div class="flow-step-title">Delegation entry point</div>
+      <div class="flow-step-desc">issue · PR · Agents tab · VS · Raycast · Mobile · Jira · REST</div>
+    </div>
+    <div class="flow-connector"></div>
+    <div class="flow-step">
+      <div class="flow-step-title">Copilot control plane</div>
+      <div class="flow-step-desc">policy check · model routing · audit event</div>
+    </div>
+    <div class="flow-connector"></div>
+    <div class="flow-step flow-highlight">
+      <div class="flow-step-title">GitHub Actions runner</div>
+      <div class="flow-step-desc">
+        Linux default · Windows opt-in · self-hosted · larger<br/>
+        › built-in: clone, start agent firewall<br/>
+        › <code>.github/workflows/copilot-setup-steps.yml</code> (your setup)<br/>
+        › agent loop: plan → tools → edits → subagents<br/>
+        › validation (parallel): CodeQL, GHAD, secret scanning, Copilot code review<br/>
+        › commit (signed, co-author = delegator) with trailer <code>Agent-Logs-Url: &lt;session log link&gt;</code>
+      </div>
+    </div>
+    <div class="flow-connector"></div>
+    <div class="flow-step">
+      <div class="flow-step-title">push → optionally open draft PR</div>
+    </div>
+  </div>
+  </div>
+  <aside class="speaker-notes" hidden>Walk top-to-bottom. The single most important box is <code>copilot-setup-steps.yml</code> — <strong>that</strong> is where you teach the agent to build your project. The job must be named <code>copilot-setup-steps</code> or the agent ignores the file.</aside>
+</article>

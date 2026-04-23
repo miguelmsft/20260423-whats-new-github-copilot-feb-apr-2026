@@ -1,0 +1,18 @@
+<article class="slide" data-number="9" data-type="code-example" data-section="Copilot CLI">
+  <div class="slide-bg"></div>
+  <div class="slide-content">
+    <h1 class="slide-title">BYOK: environment-variable driven</h1>
+    <div class="code-block"><span class="cmt"># Local Ollama</span>
+<span class="kw">export</span> COPILOT_PROVIDER_BASE_URL=<span class="str">http://localhost:11434</span>
+<span class="kw">export</span> COPILOT_MODEL=<span class="str">llama3.2</span>
+<span class="fn">copilot</span>
+
+<span class="cmt"># Fully air-gapped (offline + local)</span>
+<span class="kw">export</span> COPILOT_PROVIDER_BASE_URL=<span class="str">http://localhost:11434</span>
+<span class="kw">export</span> COPILOT_MODEL=<span class="str">llama3.2</span>
+<span class="kw">export</span> COPILOT_OFFLINE=<span class="num">true</span>
+<span class="fn">copilot</span></div>
+  <p class="slide-body" style="font-size:26px"><code>COPILOT_PROVIDER_TYPE</code>: <code>openai</code> (default) | <code>azure</code> | <code>anthropic</code>. <code>COPILOT_OFFLINE=true</code> disables telemetry and blocks GitHub servers — but only guarantees isolation if your provider is also local.</p>
+  </div>
+  <aside class="speaker-notes" hidden>Slots cleanly into direnv, shell profiles, container images. Models need tool-calling, streaming, ideally 128k+ context. Built-in sub-agents inherit the provider config. Cost: BYOK usage is billed by your chosen provider (CLI research doesn't state anything about Copilot request-quota treatment for CLI BYOK — don't claim that on stage).</aside>
+</article>

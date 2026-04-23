@@ -1,0 +1,16 @@
+<article class="slide" data-number="18" data-type="table" data-section="Copilot in VS Code">
+  <div class="slide-bg"></div>
+  <div class="slide-content">
+    <h1 class="slide-title">The three-level permissions picker (v1.111)</h1>
+    <table class="slide-table">
+    <thead><tr><th>Level</th><th>Behavior</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Default Approvals</strong></td><td>Uses your configured approvals; tools that require approval prompt.</td></tr>
+      <tr><td><strong>Bypass Approvals</strong></td><td>Auto-approves all tool calls, auto-retries on errors.</td></tr>
+      <tr><td><strong>Autopilot</strong> (Preview)</td><td>Auto-approves, auto-retries, <strong>auto-answers questions</strong>, iterates until the agent calls <code>task_complete</code>.</td></tr>
+    </tbody>
+  </table>
+  <p class="slide-body center" style="font-size:28px">Setting: <code>chat.autopilot.enabled</code> (off in Stable, on in Insiders). Bypass/Autopilot gate behind a first-run warning.</p>
+  </div>
+  <aside class="speaker-notes" hidden>Autopilot is the first user-facing <strong>loop-termination contract</strong> in Copilot-in-VS-Code. The agent owns the "am I done?" decision via the dedicated task_complete tool. Demo: VS Code agent mode edit across 3 files in Autopilot and watch it call task_complete. Extended to Copilot CLI sessions in v1.112.</aside>
+</article>

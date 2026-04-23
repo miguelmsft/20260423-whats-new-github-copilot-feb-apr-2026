@@ -1,0 +1,9 @@
+<article class="slide" data-number="8" data-type="single-point" data-section="Copilot CLI">
+  <div class="slide-bg"></div>
+  <div class="slide-content">
+    <h1 class="slide-title">BYOK, local models, and offline mode</h1>
+    <div class="callout-wrap"><span class="date-callout">Apr 7, 2026</span></div>
+  <p class="slide-body center">Point the CLI at any <strong>OpenAI-compatible endpoint</strong>, Azure OpenAI, Anthropic, or a local runtime (Ollama, vLLM, Foundry Local) — and GitHub authentication becomes optional.</p>
+  </div>
+  <aside class="speaker-notes" hidden>Bigger deal than it sounds. Before Apr 7 the CLI only talked to GitHub-hosted routing. Now you can air-gap it. Important guarantee from the changelog: <strong>no silent fallback</strong> — if your provider config is invalid, the CLI errors out rather than leaking context to GitHub-hosted infra.</aside>
+</article>

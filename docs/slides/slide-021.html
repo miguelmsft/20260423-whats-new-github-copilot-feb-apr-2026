@@ -1,0 +1,13 @@
+<article class="slide" data-number="21" data-type="boxes" data-section="Copilot in VS Code">
+  <div class="slide-bg"></div>
+  <div class="slide-content">
+    <h1 class="slide-title">Agent plugins: why they matter &amp; how they work</h1>
+    <div class="tool-grid">
+    <div class="tool-card"><div class="tool-card-icon">💡</div><div class="tool-card-title">The value</div><div class="tool-card-body">Plugins let teams <strong>package and share</strong> reusable agent capabilities — skills, commands, agents, MCP servers, and hooks — as installable bundles from Git repos.</div></div>
+    <div class="tool-card"><div class="tool-card-icon">🔧</div><div class="tool-card-title">How it works</div><div class="tool-card-body">A plugin is <em>just a Git repo</em>. Install from marketplaces (<code>copilot-plugins</code>, <code>awesome-copilot</code>, or your own private repo) via <code>@agentPlugins</code> in the Extensions view.</div></div>
+    <div class="tool-card"><div class="tool-card-icon">🏢</div><div class="tool-card-title">Enterprise control</div><div class="tool-card-body"><code>chat.plugins.enabled</code> (org-managed) · <code>chat.plugins.marketplaces</code> for internal repos · <code>chat.plugins.paths</code> for local dev. Auto-update with npm/PyPI approval gate.</div></div>
+    <div class="tool-card"><div class="tool-card-icon">🆕</div><div class="tool-card-title">v1.113 additions</div><div class="tool-card-body"><code>Chat: Manage Plugin Marketplaces</code> UI + <code>vscode://chat-plugin/…</code> URL handlers for one-click installs. Chat Customizations editor unifies all customization types.</div></div>
+  </div>
+  </div>
+  <aside class="speaker-notes" hidden>Agent plugins are the extensibility headline of v1.110. The key insight for engineering teams: you can publish an internal marketplace as a private GitHub repo and control rollout via chat.plugins.marketplaces — this is how you standardize agent capabilities across your org. Plugins bundle everything: skills, commands, agents, MCP servers, and hooks. The Chat Customizations editor (v1.113) is the unified UI over all of these. Auto-update for plugins from npm/PyPI requires approval (executable code). Source: https://code.visualstudio.com/updates/v1_110</aside>
+</article>

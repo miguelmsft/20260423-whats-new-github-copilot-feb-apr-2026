@@ -1,0 +1,13 @@
+[data-theme="warm"] {
+  --bg-primary: #faf6f1; --bg-secondary: #f0e9df;
+  --bg-card: rgba(0,0,0,0.03); --border-card: rgba(0,0,0,0.12);
+  --text-primary: #2d2a26; --text-secondary: rgba(45,42,38,0.65);
+  --accent-primary: #c47a2e; --accent-secondary: #8b5e3c;
+  --gradient-title: linear-gradient(135deg, #c47a2e, #8b5e3c);
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --kw: #b35900; --str: #0e6b3a; --cmt: #8a8580; --fn: #7c3aed; --num: #0969da;
+}
+[data-theme="warm"] .speaker-notes-overlay { background: rgba(255,255,255,0.92); color: #2d2a26; }
+[data-theme="warm"] .tool-card, [data-theme="warm"] .flow-step, [data-theme="warm"] .tree-leaf { backdrop-filter: none; }

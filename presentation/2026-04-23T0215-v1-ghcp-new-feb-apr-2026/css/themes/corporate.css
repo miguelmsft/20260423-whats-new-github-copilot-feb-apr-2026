@@ -1,0 +1,11 @@
+[data-theme="corporate"] {
+  --bg-primary: #ffffff; --bg-secondary: #f5f7fa;
+  --bg-card: rgba(0,0,0,0.02); --border-card: rgba(0,0,0,0.12);
+  --text-primary: #1a1a2e; --text-secondary: rgba(26,26,46,0.6);
+  --accent-primary: #0066cc; --accent-secondary: #003d7a;
+  --gradient-title: linear-gradient(135deg, #0066cc, #003d7a);
+  --font-heading: 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --kw: #d73a49; --str: #032f62; --cmt: #6a737d; --fn: #6f42c1; --num: #005cc5;
+}

@@ -1,0 +1,13 @@
+<article class="slide" data-number="24" data-type="list" data-section="Copilot in VS Code">
+  <div class="slide-bg"></div>
+  <div class="slide-content">
+    <h1 class="slide-title">The security story (easy to conflate)</h1>
+    <ol class="slide-list">
+    <li><strong>Agent permissions</strong> (v1.111) — <em>who decides if a tool runs</em>.</li>
+    <li><strong>Terminal sandboxing</strong> (improved v1.110) — <code>chat.tools.terminal.sandbox.*</code> with <code>allowTrustedDomains</code>.</li>
+    <li><strong>MCP server sandboxing</strong> (v1.112) — per-<code>mcp.json</code> <code>"sandboxEnabled": true</code> on macOS/Linux.</li>
+    <li><strong>Agent network filter</strong> (v1.116, group policy) — <code>chat.agent.allowedNetworkDomains</code> / <code>deniedNetworkDomains</code> for <code>fetch</code> and the integrated browser.</li>
+  </ol>
+  </div>
+  <aside class="speaker-notes" hidden>Four orthogonal concepts shipping in the same window. Easy to confuse on code-review. Light touch on (4) — group policy enterprise admins will want to know exists.</aside>
+</article>
